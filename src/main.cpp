@@ -2,11 +2,16 @@
 #include "Ball.h"
 #include "Environment.h"
 
+#include <vector>
+
 int main() {
-    InitWindow(1200, 1000, "Stage 1");
+    std::vector<Ball> balls;
+
+
+    InitWindow(800, 800, "Stage 1");
     SetTargetFPS(60);
 
-    Environment room(100.0, 100.0, 600.0, 400.0);
+    Environment room(0, 0, 800, 800, 20);
     Ball ball(400.0, 300.0, 4.0, 3.0, 15.0);
     
     while (!WindowShouldClose()) {

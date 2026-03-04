@@ -10,27 +10,27 @@ void Ball::Update(Environment& env) {
     y += speedY;
 
     // Right wall
-    if (x + radius >= env.x + env.width) {
+    if (x + radius >= env.x + env.width - env.border) {
         speedX *= -1;
-        x = env.x + env.width - radius;
+        x = env.x + env.width - env.border - radius;
     }
 
     // Left wall
-    if (x - radius <= env.x) {
+    if (x - radius <= env.x + env.border) {
         speedX *= -1;
-        x = env.x + radius;
+        x = env.x + env.border + radius;
     }
 
     // Top wall
-    if (y - radius <= env.y) {
+    if (y - radius <= env.y + env.border) {
         speedY *= -1;
-        y = env.y + radius;
+        y = env.y + env.border + radius;
     }
 
     // Bottom wall
-    if (y + radius >= env.y + env.height) {
+    if (y + radius >= env.y + env.height - env.border) {
         speedY *= -1;
-        y = env.y + env.height - radius;
+        y = env.y + env.height - env.border - radius;
     }
 
 }
