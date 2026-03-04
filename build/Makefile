@@ -153,6 +153,30 @@ src/Ball.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/PhysicsSim.dir/build.make CMakeFiles/PhysicsSim.dir/src/Ball.cpp.s
 .PHONY : src/Ball.cpp.s
 
+src/Button.o: src/Button.cpp.o
+.PHONY : src/Button.o
+
+# target to build an object file
+src/Button.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PhysicsSim.dir/build.make CMakeFiles/PhysicsSim.dir/src/Button.cpp.o
+.PHONY : src/Button.cpp.o
+
+src/Button.i: src/Button.cpp.i
+.PHONY : src/Button.i
+
+# target to preprocess a source file
+src/Button.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PhysicsSim.dir/build.make CMakeFiles/PhysicsSim.dir/src/Button.cpp.i
+.PHONY : src/Button.cpp.i
+
+src/Button.s: src/Button.cpp.s
+.PHONY : src/Button.s
+
+# target to generate assembly for a file
+src/Button.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PhysicsSim.dir/build.make CMakeFiles/PhysicsSim.dir/src/Button.cpp.s
+.PHONY : src/Button.cpp.s
+
 src/Environment.o: src/Environment.cpp.o
 .PHONY : src/Environment.o
 
@@ -213,6 +237,9 @@ help:
 	@echo "... src/Ball.o"
 	@echo "... src/Ball.i"
 	@echo "... src/Ball.s"
+	@echo "... src/Button.o"
+	@echo "... src/Button.i"
+	@echo "... src/Button.s"
 	@echo "... src/Environment.o"
 	@echo "... src/Environment.i"
 	@echo "... src/Environment.s"

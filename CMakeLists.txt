@@ -8,7 +8,7 @@ set(CMAKE_CXX_STANDARD 17)
 find_package(raylib REQUIRED)
 
 # Create the final app using the code in src/main.cpp
-add_executable(PhysicsSim src/Main.cpp src/Ball.cpp src/Environment.cpp)
+add_executable(PhysicsSim src/Main.cpp src/Ball.cpp src/Environment.cpp src/Button.cpp)
 
 # "Link" Raylib to your app so you can actually draw things
 target_link_libraries(PhysicsSim raylib)
