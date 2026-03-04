@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -isystem /opt/homebrew/Cellar/raylib/5.5/include
+CXX_INCLUDES = -I"/Users/wilson/Desktop/Projects/Physics Sim/include" -isystem /opt/homebrew/Cellar/raylib/5.5/include
 
 CXX_FLAGSarm64 = -std=gnu++17 -arch arm64 -I/opt/homebrew/Cellar/raylib/5.5/include
 

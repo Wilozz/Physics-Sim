@@ -57,10 +57,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/Users/wilson/Desktop/ /Project Other Files/Physics-Sim"
+CMAKE_SOURCE_DIR = "/Users/wilson/Desktop/Projects/Physics Sim"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/Users/wilson/Desktop/ /Project Other Files/Physics-Sim/build"
+CMAKE_BINARY_DIR = "/Users/wilson/Desktop/Projects/Physics Sim/build"
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/wilson/Desktop/ /Project Other Files/Physics-Sim/build/CMakeFiles" "/Users/wilson/Desktop/ /Project Other Files/Physics-Sim/build//CMakeFiles/progress.marks"
+	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/wilson/Desktop/Projects/Physics Sim/build/CMakeFiles" "/Users/wilson/Desktop/Projects/Physics Sim/build//CMakeFiles/progress.marks"
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/wilson/Desktop/ /Project Other Files/Physics-Sim/build/CMakeFiles" 0
+	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/wilson/Desktop/Projects/Physics Sim/build/CMakeFiles" 0
 .PHONY : all
 
 # The main clean target
@@ -129,29 +129,77 @@ PhysicsSim/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/PhysicsSim.dir/build.make CMakeFiles/PhysicsSim.dir/build
 .PHONY : PhysicsSim/fast
 
-src/main.o: src/main.cpp.o
-.PHONY : src/main.o
+src/Ball.o: src/Ball.cpp.o
+.PHONY : src/Ball.o
 
 # target to build an object file
-src/main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PhysicsSim.dir/build.make CMakeFiles/PhysicsSim.dir/src/main.cpp.o
-.PHONY : src/main.cpp.o
+src/Ball.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PhysicsSim.dir/build.make CMakeFiles/PhysicsSim.dir/src/Ball.cpp.o
+.PHONY : src/Ball.cpp.o
 
-src/main.i: src/main.cpp.i
-.PHONY : src/main.i
+src/Ball.i: src/Ball.cpp.i
+.PHONY : src/Ball.i
 
 # target to preprocess a source file
-src/main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PhysicsSim.dir/build.make CMakeFiles/PhysicsSim.dir/src/main.cpp.i
-.PHONY : src/main.cpp.i
+src/Ball.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PhysicsSim.dir/build.make CMakeFiles/PhysicsSim.dir/src/Ball.cpp.i
+.PHONY : src/Ball.cpp.i
 
-src/main.s: src/main.cpp.s
-.PHONY : src/main.s
+src/Ball.s: src/Ball.cpp.s
+.PHONY : src/Ball.s
 
 # target to generate assembly for a file
-src/main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PhysicsSim.dir/build.make CMakeFiles/PhysicsSim.dir/src/main.cpp.s
-.PHONY : src/main.cpp.s
+src/Ball.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PhysicsSim.dir/build.make CMakeFiles/PhysicsSim.dir/src/Ball.cpp.s
+.PHONY : src/Ball.cpp.s
+
+src/Environment.o: src/Environment.cpp.o
+.PHONY : src/Environment.o
+
+# target to build an object file
+src/Environment.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PhysicsSim.dir/build.make CMakeFiles/PhysicsSim.dir/src/Environment.cpp.o
+.PHONY : src/Environment.cpp.o
+
+src/Environment.i: src/Environment.cpp.i
+.PHONY : src/Environment.i
+
+# target to preprocess a source file
+src/Environment.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PhysicsSim.dir/build.make CMakeFiles/PhysicsSim.dir/src/Environment.cpp.i
+.PHONY : src/Environment.cpp.i
+
+src/Environment.s: src/Environment.cpp.s
+.PHONY : src/Environment.s
+
+# target to generate assembly for a file
+src/Environment.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PhysicsSim.dir/build.make CMakeFiles/PhysicsSim.dir/src/Environment.cpp.s
+.PHONY : src/Environment.cpp.s
+
+src/Main.o: src/Main.cpp.o
+.PHONY : src/Main.o
+
+# target to build an object file
+src/Main.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PhysicsSim.dir/build.make CMakeFiles/PhysicsSim.dir/src/Main.cpp.o
+.PHONY : src/Main.cpp.o
+
+src/Main.i: src/Main.cpp.i
+.PHONY : src/Main.i
+
+# target to preprocess a source file
+src/Main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PhysicsSim.dir/build.make CMakeFiles/PhysicsSim.dir/src/Main.cpp.i
+.PHONY : src/Main.cpp.i
+
+src/Main.s: src/Main.cpp.s
+.PHONY : src/Main.s
+
+# target to generate assembly for a file
+src/Main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PhysicsSim.dir/build.make CMakeFiles/PhysicsSim.dir/src/Main.cpp.s
+.PHONY : src/Main.cpp.s
 
 # Help Target
 help:
@@ -162,9 +210,15 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... PhysicsSim"
-	@echo "... src/main.o"
-	@echo "... src/main.i"
-	@echo "... src/main.s"
+	@echo "... src/Ball.o"
+	@echo "... src/Ball.i"
+	@echo "... src/Ball.s"
+	@echo "... src/Environment.o"
+	@echo "... src/Environment.i"
+	@echo "... src/Environment.s"
+	@echo "... src/Main.o"
+	@echo "... src/Main.i"
+	@echo "... src/Main.s"
 .PHONY : help
 
 

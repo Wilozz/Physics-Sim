@@ -1,3 +1,3 @@
-/Users/wilson/Desktop/ /Project Other Files/Physics-Sim/build/CMakeFiles/PhysicsSim.dir
-/Users/wilson/Desktop/ /Project Other Files/Physics-Sim/build/CMakeFiles/edit_cache.dir
-/Users/wilson/Desktop/ /Project Other Files/Physics-Sim/build/CMakeFiles/rebuild_cache.dir
+/Users/wilson/Desktop/Projects/Physics Sim/build/CMakeFiles/PhysicsSim.dir
+/Users/wilson/Desktop/Projects/Physics Sim/build/CMakeFiles/edit_cache.dir
+/Users/wilson/Desktop/Projects/Physics Sim/build/CMakeFiles/rebuild_cache.dir

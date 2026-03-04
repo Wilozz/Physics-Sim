@@ -53,10 +53,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/Users/wilson/Desktop/ /Project Other Files/Physics-Sim"
+CMAKE_SOURCE_DIR = "/Users/wilson/Desktop/Projects/Physics Sim"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/Users/wilson/Desktop/ /Project Other Files/Physics-Sim/build"
+CMAKE_BINARY_DIR = "/Users/wilson/Desktop/Projects/Physics Sim/build"
 
 # Include any dependencies generated for this target.
 include CMakeFiles/PhysicsSim.dir/depend.make
@@ -72,32 +72,64 @@ include CMakeFiles/PhysicsSim.dir/flags.make
 CMakeFiles/PhysicsSim.dir/codegen:
 .PHONY : CMakeFiles/PhysicsSim.dir/codegen
 
-CMakeFiles/PhysicsSim.dir/src/main.cpp.o: CMakeFiles/PhysicsSim.dir/flags.make
-CMakeFiles/PhysicsSim.dir/src/main.cpp.o: /Users/wilson/Desktop/\ /Project\ Other\ Files/Physics-Sim/src/main.cpp
-CMakeFiles/PhysicsSim.dir/src/main.cpp.o: CMakeFiles/PhysicsSim.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/wilson/Desktop/ /Project Other Files/Physics-Sim/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/PhysicsSim.dir/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PhysicsSim.dir/src/main.cpp.o -MF CMakeFiles/PhysicsSim.dir/src/main.cpp.o.d -o CMakeFiles/PhysicsSim.dir/src/main.cpp.o -c "/Users/wilson/Desktop/ /Project Other Files/Physics-Sim/src/main.cpp"
+CMakeFiles/PhysicsSim.dir/src/Main.cpp.o: CMakeFiles/PhysicsSim.dir/flags.make
+CMakeFiles/PhysicsSim.dir/src/Main.cpp.o: /Users/wilson/Desktop/Projects/Physics\ Sim/src/Main.cpp
+CMakeFiles/PhysicsSim.dir/src/Main.cpp.o: CMakeFiles/PhysicsSim.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/wilson/Desktop/Projects/Physics Sim/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/PhysicsSim.dir/src/Main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PhysicsSim.dir/src/Main.cpp.o -MF CMakeFiles/PhysicsSim.dir/src/Main.cpp.o.d -o CMakeFiles/PhysicsSim.dir/src/Main.cpp.o -c "/Users/wilson/Desktop/Projects/Physics Sim/src/Main.cpp"
 
-CMakeFiles/PhysicsSim.dir/src/main.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/PhysicsSim.dir/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/Users/wilson/Desktop/ /Project Other Files/Physics-Sim/src/main.cpp" > CMakeFiles/PhysicsSim.dir/src/main.cpp.i
+CMakeFiles/PhysicsSim.dir/src/Main.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/PhysicsSim.dir/src/Main.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/Users/wilson/Desktop/Projects/Physics Sim/src/Main.cpp" > CMakeFiles/PhysicsSim.dir/src/Main.cpp.i
 
-CMakeFiles/PhysicsSim.dir/src/main.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/PhysicsSim.dir/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/wilson/Desktop/ /Project Other Files/Physics-Sim/src/main.cpp" -o CMakeFiles/PhysicsSim.dir/src/main.cpp.s
+CMakeFiles/PhysicsSim.dir/src/Main.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/PhysicsSim.dir/src/Main.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/wilson/Desktop/Projects/Physics Sim/src/Main.cpp" -o CMakeFiles/PhysicsSim.dir/src/Main.cpp.s
+
+CMakeFiles/PhysicsSim.dir/src/Ball.cpp.o: CMakeFiles/PhysicsSim.dir/flags.make
+CMakeFiles/PhysicsSim.dir/src/Ball.cpp.o: /Users/wilson/Desktop/Projects/Physics\ Sim/src/Ball.cpp
+CMakeFiles/PhysicsSim.dir/src/Ball.cpp.o: CMakeFiles/PhysicsSim.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/wilson/Desktop/Projects/Physics Sim/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/PhysicsSim.dir/src/Ball.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PhysicsSim.dir/src/Ball.cpp.o -MF CMakeFiles/PhysicsSim.dir/src/Ball.cpp.o.d -o CMakeFiles/PhysicsSim.dir/src/Ball.cpp.o -c "/Users/wilson/Desktop/Projects/Physics Sim/src/Ball.cpp"
+
+CMakeFiles/PhysicsSim.dir/src/Ball.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/PhysicsSim.dir/src/Ball.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/Users/wilson/Desktop/Projects/Physics Sim/src/Ball.cpp" > CMakeFiles/PhysicsSim.dir/src/Ball.cpp.i
+
+CMakeFiles/PhysicsSim.dir/src/Ball.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/PhysicsSim.dir/src/Ball.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/wilson/Desktop/Projects/Physics Sim/src/Ball.cpp" -o CMakeFiles/PhysicsSim.dir/src/Ball.cpp.s
+
+CMakeFiles/PhysicsSim.dir/src/Environment.cpp.o: CMakeFiles/PhysicsSim.dir/flags.make
+CMakeFiles/PhysicsSim.dir/src/Environment.cpp.o: /Users/wilson/Desktop/Projects/Physics\ Sim/src/Environment.cpp
+CMakeFiles/PhysicsSim.dir/src/Environment.cpp.o: CMakeFiles/PhysicsSim.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/wilson/Desktop/Projects/Physics Sim/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/PhysicsSim.dir/src/Environment.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/PhysicsSim.dir/src/Environment.cpp.o -MF CMakeFiles/PhysicsSim.dir/src/Environment.cpp.o.d -o CMakeFiles/PhysicsSim.dir/src/Environment.cpp.o -c "/Users/wilson/Desktop/Projects/Physics Sim/src/Environment.cpp"
+
+CMakeFiles/PhysicsSim.dir/src/Environment.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/PhysicsSim.dir/src/Environment.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/Users/wilson/Desktop/Projects/Physics Sim/src/Environment.cpp" > CMakeFiles/PhysicsSim.dir/src/Environment.cpp.i
+
+CMakeFiles/PhysicsSim.dir/src/Environment.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/PhysicsSim.dir/src/Environment.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/wilson/Desktop/Projects/Physics Sim/src/Environment.cpp" -o CMakeFiles/PhysicsSim.dir/src/Environment.cpp.s
 
 # Object files for target PhysicsSim
 PhysicsSim_OBJECTS = \
-"CMakeFiles/PhysicsSim.dir/src/main.cpp.o"
+"CMakeFiles/PhysicsSim.dir/src/Main.cpp.o" \
+"CMakeFiles/PhysicsSim.dir/src/Ball.cpp.o" \
+"CMakeFiles/PhysicsSim.dir/src/Environment.cpp.o"
 
 # External object files for target PhysicsSim
 PhysicsSim_EXTERNAL_OBJECTS =
 
-PhysicsSim: CMakeFiles/PhysicsSim.dir/src/main.cpp.o
+PhysicsSim: CMakeFiles/PhysicsSim.dir/src/Main.cpp.o
+PhysicsSim: CMakeFiles/PhysicsSim.dir/src/Ball.cpp.o
+PhysicsSim: CMakeFiles/PhysicsSim.dir/src/Environment.cpp.o
 PhysicsSim: CMakeFiles/PhysicsSim.dir/build.make
 PhysicsSim: /opt/homebrew/Cellar/raylib/5.5/lib/libraylib.dylib
 PhysicsSim: CMakeFiles/PhysicsSim.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/Users/wilson/Desktop/ /Project Other Files/Physics-Sim/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable PhysicsSim"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/Users/wilson/Desktop/Projects/Physics Sim/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable PhysicsSim"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/PhysicsSim.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -109,6 +141,6 @@ CMakeFiles/PhysicsSim.dir/clean:
 .PHONY : CMakeFiles/PhysicsSim.dir/clean
 
 CMakeFiles/PhysicsSim.dir/depend:
-	cd "/Users/wilson/Desktop/ /Project Other Files/Physics-Sim/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/Users/wilson/Desktop/ /Project Other Files/Physics-Sim" "/Users/wilson/Desktop/ /Project Other Files/Physics-Sim" "/Users/wilson/Desktop/ /Project Other Files/Physics-Sim/build" "/Users/wilson/Desktop/ /Project Other Files/Physics-Sim/build" "/Users/wilson/Desktop/ /Project Other Files/Physics-Sim/build/CMakeFiles/PhysicsSim.dir/DependInfo.cmake" "--color=$(COLOR)" PhysicsSim
+	cd "/Users/wilson/Desktop/Projects/Physics Sim/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/Users/wilson/Desktop/Projects/Physics Sim" "/Users/wilson/Desktop/Projects/Physics Sim" "/Users/wilson/Desktop/Projects/Physics Sim/build" "/Users/wilson/Desktop/Projects/Physics Sim/build" "/Users/wilson/Desktop/Projects/Physics Sim/build/CMakeFiles/PhysicsSim.dir/DependInfo.cmake" "--color=$(COLOR)" PhysicsSim
 .PHONY : CMakeFiles/PhysicsSim.dir/depend
 
