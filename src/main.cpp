@@ -36,9 +36,25 @@ int main() {
     while (!WindowShouldClose()) {
         newBallButton.Update();
 
-        for (auto& ball : balls) {
-            ball.Update(room);
+        int subSteps = 8;
+        float dt = 1.0f / subSteps;
+
+        for (int s = 0; s < subSteps; s++) {
+            // Update Ball positions and check wall collisions
+            for (auto& b : balls) {
+                // We pass 'dt' to tell the ball to only move a fraction of its speed
+                b.Update(room, dt); 
+            }
+
+            // Check collisions between balls
+            for (size_t i = 0; i < balls.size(); i++) {
+                for (size_t j = i + 1; j < balls.size(); j++) {
+                    balls[i].ResolveCollision(balls[j]);
+                }
+            }
         }
+
+
 
         // Draw background
         BeginDrawing();

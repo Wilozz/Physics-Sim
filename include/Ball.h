@@ -16,8 +16,9 @@ class Ball {
         Ball(float x, float y, float speedX, float speedY, float radius);
 
         // Methods
-        void Update(Environment& env);
+        void Update(Environment& env, float dt);
         void Draw();
+        void ResolveCollision(Ball& otherBall);
 };
 
 #endif
